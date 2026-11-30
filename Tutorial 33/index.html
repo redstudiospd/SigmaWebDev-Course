@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multicolored navbar using CSS Variables</title>
+    <style>
+        :root {
+            --primarycolor: rgb(244, 94, 80);
+            --seccolor: rgb(218, 65, 65);
+            --accent: rgb(205, 108, 29);
+            --fontcolor: rgb(0, 0, 0);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--accent);
+        }
+
+        ul li {
+            list-style: none;
+            margin: 2px;
+            padding: 10px 16px;
+        }
+
+        .nav {
+            display: flex;
+            background-color: var(--primarycolor);
+            color: var(--fontcolor);
+        }
+
+        p {
+            background-color: var(--seccolor);
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <ul class="nav">
+            <li style="background-color: var(--primarycolor);">Home</li>
+            <li style="background-color: var(--seccolor);">About</li>
+            <li style="background-color: var(--accent);">Contact</li>
+        </ul>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia inventore et magnam quibusdam, cum laborum
+            exercitationem corrupti nisi quia sequi, nemo aperiam modi commodi iusto deserunt temporibus quam ipsam
+            odio! Aut, omnis similique. A, distinctio. Dolorem architecto sint impedit quisquam expedita qui possimus
+            illum suscipit.</p>
+    </div>
+</body>
+
+</html>
