@@ -145,7 +145,7 @@ Style directly in your markup with small utility classes instead of writing sepa
 - [x] Tutorial 27
 - [x] Tutorial 28
 - [x] Tutorial 29
-- [ ] Tutorial 30
+- [x] Tutorial 30
 - [ ] Tutorial 31
 - [ ] Tutorial 32
 - [ ] Tutorial 33
